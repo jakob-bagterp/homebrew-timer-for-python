@@ -3,8 +3,8 @@ class TimerForPython < Formula
 
   desc "Makes it easy to measure time and performance of Python programs"
   homepage "https://github.com/jakob-bagterp/timer-for-python"
-  url "https://github.com/jakob-bagterp/timer-for-python/releases/download/v0.9.14/timer_for_python-0.9.14.tar.gz"
-  sha256 "2ee3ccd72e8413b5638a87a955c5b5e1dfa62fcb45998c0878ce255f76c59118"
+  url "https://github.com/jakob-bagterp/timer-for-python/releases/download/v0.10.0/timer_for_python-0.10.0.tar.gz"
+  sha256 "f8eebd25298d31ed0ce93aecca02b99ec2b41886599c02ac161a3b6b4fc0e909"
   license "MIT"
 
   depends_on "python@3.11"
